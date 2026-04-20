@@ -1,0 +1,25 @@
+{
+  "id": "gminy-ludnosc",
+  "name": "Ludność gmin Polski",
+  "description": "Wyszukiwarka ludności w gminach Polski – szukaj po nazwie gminy, powiatu, województwa lub typie gminy",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "defaultLimit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50,
+        "default": 10,
+        "description": "Domyślna liczba wyników zwracanych, gdy limit nie jest podany."
+      },
+      "maxLimit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100,
+        "default": 30,
+        "description": "Maksymalna liczba wyników zwracanych przez narzędzie lub polecenie."
+      }
+    }
+  }
+}

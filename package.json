@@ -1,0 +1,38 @@
+{
+  "name": "gminy-ludnosc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenClaw plugin – wyszukiwarka ludności w gminach Polski.",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "gminy.json",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "openclaw": "2026.4.10"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.2"
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.4.10",
+      "minGatewayVersion": "2026.4.10"
+    },
+    "build": {
+      "openclawVersion": "2026.4.10",
+      "pluginSdkVersion": "2026.4.10"
+    }
+  }
+}
